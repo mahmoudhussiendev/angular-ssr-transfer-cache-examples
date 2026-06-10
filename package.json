@@ -1,0 +1,10 @@
+{
+  "name": "angular-ssr-transfer-cache-examples",
+  "version": "1.0.0",
+  "description": "4 fixes for duplicate API calls in Angular SSR",
+  "scripts": {
+    "build": "echo 'See individual fix folders — copy relevant files into your Angular project'"
+  },
+  "keywords": ["angular", "ssr", "transfer-cache", "hydration", "duplicate-api-calls"],
+  "license": "MIT"
+}
